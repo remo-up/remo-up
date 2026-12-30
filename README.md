@@ -12,9 +12,11 @@ I started in vehicle sales, connecting buyers on Facebook with dealerships. That
 | --- | --- | --- |
 | [Orbit CRM](https://remo-up.github.io/orbit-crm/) | Move Harbour Bikes to Won and watch the totals change. Reset the sample pipeline at any time. | [Browser demo and full-stack app](https://github.com/remo-up/orbit-crm) |
 | [Contrast Desk](https://remo-up.github.io/contrast-desk/) | Pick two colours and check how the contrast ratio affects readability at different text sizes. | [JavaScript](https://github.com/remo-up/contrast-desk) |
-| [Sovereign](https://remo-up.github.io/interactive-studio/#sovereign) | Filter cars by price and build a shortlist. | [JavaScript](https://github.com/remo-up/interactive-studio) |
-| [Halden Build](https://remo-up.github.io/interactive-studio/#halden) | Compare renovation and new build estimates, then check project progress. | [JavaScript](https://github.com/remo-up/interactive-studio) |
-| [Kgato](https://remo-up.github.io/interactive-studio/#kgato) | Switch between planning applications to see each stage and next action. | [JavaScript](https://github.com/remo-up/interactive-studio) |
+| [Sovereign](https://remo-up.github.io/interactive-studio/sovereign.html) | Compare pre-owned cars and estimate monthly payments. | [Website source](https://github.com/remo-up/interactive-studio/blob/main/sovereign.html) |
+| [Halden Build](https://remo-up.github.io/interactive-studio/halden.html) | Explore building services, check a suburb and try the quote form. | [Website source](https://github.com/remo-up/interactive-studio/blob/main/halden.html) |
+| [Kgato](https://remo-up.github.io/interactive-studio/kgato.html) | Track a sample application and compare planning timelines. | [Website source](https://github.com/remo-up/interactive-studio/blob/main/kgato.html) |
+
+[Run the three website projects locally](https://github.com/remo-up/interactive-studio#run-locally) · [Explore the scripts and styles](https://github.com/remo-up/interactive-studio)
 
 Orbit keeps demo changes in your browser tab. The local version uses React, TypeScript, Node.js and SQLite.
 
