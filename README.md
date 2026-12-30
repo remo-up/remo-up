@@ -6,6 +6,15 @@ I started in vehicle sales, connecting buyers on Facebook with dealerships. That
 
 [LinkedIn](https://www.linkedin.com/in/remoabetswe-phage-2068983b2) · [Portfolio](https://phagesenterprise.netlify.app)
 
+## Live demos
+
+| Try it | What to do | Code |
+| --- | --- | --- |
+| [Orbit CRM](https://remo-up.github.io/orbit-crm/) | Move Harbour Bikes to Won and watch the totals change. Reset the sample pipeline at any time. | [Browser demo and full-stack app](https://github.com/remo-up/orbit-crm) |
+| [Contrast Desk](https://remo-up.github.io/contrast-desk/) | Pick two colours and check how the contrast ratio affects readability at different text sizes. | [JavaScript](https://github.com/remo-up/contrast-desk) |
+
+Orbit keeps demo changes in your browser tab. The local version uses React, TypeScript, Node.js and SQLite.
+
 ## Selected work
 
 ### VELO CRM · WhatsApp lead management
@@ -22,10 +31,23 @@ One engineering decision I made was to separate webhook delivery from the origin
 
 I built an internal tool for researching prospects and reviewing outreach drafts. A person reviews the message before it goes out.
 
+### WorkflowConnect and Content Studio
+
+I built WorkflowConnect around how a service team handles field work. For video production, I worked on a separate tool that turns episode scripts into narrated, captioned videos using Remotion.
+
+## Websites and design concepts
+
+- **Sovereign** — A dealership demo for browsing pre-owned vehicles in South Africa.
+- **Little Swift Investments** — A service website that guides visitors from exploring business services to requesting a consultation.
+- **Fumi & Mixo** — A consulting website presenting forensic investigation and advisory services.
+- **All That Glow** — Shopify storefront design, packaging and labels using the client’s logo and photography.
+- **Halden Build and Kgato** — Fictional construction and town-planning demos exploring quote requests, project progress and application timelines.
+- **Tavern Owner Membership** — A website concept that introduces the membership through community stories.
+
 ## Tools I use
 
 - **Frontend** — React, TypeScript, Vite
-- **Backend** — PHP, SQL, REST APIs, webhooks
+- **Backend** — PHP, Python, Node.js, SQL, REST APIs, webhooks
 - **Integrations** — Twilio WhatsApp, AI-assisted workflows
 
 I hold a Higher Certificate in Software Engineering from Eduvos. I’m open to full-stack development, integration and applied AI roles. I’m happy to walk through the design decisions behind my private projects.
