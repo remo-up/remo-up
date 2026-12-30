@@ -12,6 +12,9 @@ I started in vehicle sales, connecting buyers on Facebook with dealerships. That
 | --- | --- | --- |
 | [Orbit CRM](https://remo-up.github.io/orbit-crm/) | Move Harbour Bikes to Won and watch the totals change. Reset the sample pipeline at any time. | [Browser demo and full-stack app](https://github.com/remo-up/orbit-crm) |
 | [Contrast Desk](https://remo-up.github.io/contrast-desk/) | Pick two colours and check how the contrast ratio affects readability at different text sizes. | [JavaScript](https://github.com/remo-up/contrast-desk) |
+| [Sovereign](https://remo-up.github.io/interactive-studio/#sovereign) | Filter cars by price and build a shortlist. | [JavaScript](https://github.com/remo-up/interactive-studio) |
+| [Halden Build](https://remo-up.github.io/interactive-studio/#halden) | Compare renovation and new build estimates, then check project progress. | [JavaScript](https://github.com/remo-up/interactive-studio) |
+| [Kgato](https://remo-up.github.io/interactive-studio/#kgato) | Switch between planning applications to see each stage and next action. | [JavaScript](https://github.com/remo-up/interactive-studio) |
 
 Orbit keeps demo changes in your browser tab. The local version uses React, TypeScript, Node.js and SQLite.
 
@@ -37,11 +40,9 @@ I built WorkflowConnect around how a service team handles field work. For video 
 
 ## Websites and design concepts
 
-- **Sovereign** — A dealership demo for browsing pre-owned vehicles in South Africa.
 - **Little Swift Investments** — A service website that guides visitors from exploring business services to requesting a consultation.
 - **Fumi & Mixo** — A consulting website presenting forensic investigation and advisory services.
 - **All That Glow** — Shopify storefront design, packaging and labels using the client’s logo and photography.
-- **Halden Build and Kgato** — Fictional construction and town-planning demos exploring quote requests, project progress and application timelines.
 - **Tavern Owner Membership** — A website concept that introduces the membership through community stories.
 
 ## Tools I use
